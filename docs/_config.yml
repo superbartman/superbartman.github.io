@@ -1,0 +1,5 @@
+# Keep VuePress ~@img paths out of Jekyll's home-directory expansion.
+relative_links:
+  exclude:
+    - blog/VirgilAbloh.md
+    - health/README.md
